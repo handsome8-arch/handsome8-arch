@@ -1,4 +1,4 @@
-# Hi there 👋, I'm [Your Name]
+# Hi there 👋, I'm [handsome8-arch]
 
 Welcome to my GitHub profile!  
 I’m passionate about **technology, coding, and learning new things**.
