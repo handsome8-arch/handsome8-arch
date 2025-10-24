@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋, I'm [Your Name]
 
-<!--
-**handsome8-arch/handsome8-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!  
+I’m passionate about **technology, coding, and learning new things**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently learning
+- JavaScript
+- Python
+- Git & GitHub
+
+---
+
+### 💻 I work with
+- HTML, CSS, JavaScript  
+- Python  
+- Git & GitHub  
+
+---
+
+### 📫 How to reach me
+- Email: [your@email.com]
+- Instagram: [yourusername]
+- LinkedIn: [your-linkedin-url]
+
+---
+
+⭐️ *“Code. Learn. Improve. Repeat.”*  
